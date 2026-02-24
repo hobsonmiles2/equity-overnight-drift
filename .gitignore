@@ -1,0 +1,35 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.log
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local scratch / transient artifacts
+tmpclaude-*-cwd
+**/tmpclaude-*-cwd
+*_temp.txt
+cell*.txt
+CHANGES_SUMMARY.txt
+
+# Backup notebooks
+**/*backup*.ipynb
+
+# Project-generated heavy artifacts
+data/raw/
+data/processed/
+results/
+*.parquet
+*.pkl
